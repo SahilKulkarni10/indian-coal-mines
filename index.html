@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MineSight-AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""/>
+    <style>
+      .leaflet-container {
+        background: #1a202c; /* A dark background for the map */
+      }
+      .leaflet-popup-content-wrapper, .leaflet-popup-tip {
+        background: #2d3748;
+        color: #e2e8f0;
+      }
+      .leaflet-control-zoom-in, .leaflet-control-zoom-out {
+        background-color: #2d3748 !important;
+        color: #e2e8f0 !important;
+        border-color: #4a5568 !important;
+      }
+      .leaflet-control-zoom-in:hover, .leaflet-control-zoom-out:hover {
+        background-color: #4a5568 !important;
+      }
+       .recharts-text.recharts-cartesian-axis-tick-value {
+        fill: #a0aec0; /* Lighter gray for axis text */
+      }
+      .recharts-label {
+        fill: #cbd5e0; /* Even lighter for labels */
+      }
+      /* For Chatbot Scrollbar */
+      .chatbot-messages::-webkit-scrollbar {
+        width: 6px;
+      }
+      .chatbot-messages::-webkit-scrollbar-track {
+        background: #2d3748;
+      }
+      .chatbot-messages::-webkit-scrollbar-thumb {
+        background: #4a5568;
+        border-radius: 3px;
+      }
+      .chatbot-messages::-webkit-scrollbar-thumb:hover {
+        background: #718096;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.3.0",
+    "geojson": "https://aistudiocdn.com/geojson@^0.5.0",
+    "react-leaflet": "https://aistudiocdn.com/react-leaflet@^5.0.0",
+    "leaflet": "https://aistudiocdn.com/leaflet@^1.9.4",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^0.2.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-900 text-gray-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
